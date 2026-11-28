@@ -98,7 +98,7 @@ class PokemonTests(TestCase):
             image_url="https://example.com/charmander.png"
         )
         
-
+## tests sur la création d'un Pokémon et la récupération des Pokémon par différents critères
     def test_pokemon_creation(self):
         pikachu = Pokemon.objects.get(pokemon_id=25)
 
