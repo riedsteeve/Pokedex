@@ -3,6 +3,7 @@ from pokédex.models import Pokemon
 import requests
 
 
+# Commande pour faciliter l'importation des Pokémon depuis PokeAPI
 class Command(BaseCommand):
     help = "Importe les 251 premiers Pokémon depuis PokeAPI"
 
@@ -21,7 +22,9 @@ class Command(BaseCommand):
 
             data = response.json()
 
+            # Récupération des types du Pokémon
             types = [t["type"]["name"] for t in data["types"]]
+
             # Mise à jour ou création du Pokémon dans la base de données
             Pokemon.objects.update_or_create(
                 pokemon_id=pokemon_id,

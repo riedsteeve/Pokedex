@@ -1,5 +1,6 @@
 from .models import Pokemon
 
+# Services pour interagir avec les Pokémon
 def get_all_pokemon():
     return Pokemon.objects.all()
 
