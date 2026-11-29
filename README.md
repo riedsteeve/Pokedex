@@ -149,9 +149,9 @@ Avant de livrer, `tailwind build` produit la version finale du CSS.
 | Rôle | Membre |
 |------|--------|
 | Données & API | Lise |
-| Affichage & recherche | _à compléter_ |
+| Affichage & recherche | Teddy |
 | Gestion des équipes | Steeve |
-| Combat & documentation | _à compléter_ |
+| Combat & documentation | Eliaz |
 
 ## Sécurité
 
